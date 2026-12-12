@@ -6,15 +6,21 @@
 
 [下载单文件离线版](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow.html) · 电脑键鼠 · WebGL 2
 
-[![日食下的 09 号太阳观测站与首领「日蚀」](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
+[![日食下的 09 号太阳观测站与首领「日蚀」](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)
 
-**[下载 Mac 版](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-macOS-arm64.zip)**　·　**[32 秒实机演示，含原声](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)**　·　[版本与校验值](https://github.com/itsumu/Afterglow/releases/tag/v1.0.1)
+**[下载 Mac 版](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-macOS-arm64.zip)**　·　**[75 秒玩法演示](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)**　·　[32 秒短片](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)　·　[版本与校验值](https://github.com/itsumu/Afterglow/releases/tag/v1.0.1)
 
 日食开始，09 号太阳观测站的守卫失控。你只有一座平台、一台双模式能量投影器和两次可恢复的冲刺。穿过弹幕，击碎无人机的发光核心，在日冕风暴中夺回观测站。
 
 这是一款用 Godot 4.7 制作的单人第一人称射击短篇。四波战斗共 36 个目标，三档难度分别记录最高分。游戏可离线运行，界面为简体中文。
 
-[![实机片段，包含连射、蓄力攻击和首领战](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
+## [玩法演示 · 1 分 15 秒](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)
+
+从一次蓄力双杀到守住观测站，跟着亮起的按键看完四波战斗。视频剪自一局由脚本操控的实机通关录像，保留游戏原声，附中英文操作提示和章节标记。
+
+`00:00` 蓄力与暴击　·　`00:06` 冲刺躲光束　·　`00:12` 强化三选一　·　`00:17` 展开时隙　·　`00:39` 冲刺回盾　·　`00:52` 跳过首领冲击波
+
+[![实机片段，包含连射、蓄力攻击和首领战](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)
 
 ## 开始游戏
 

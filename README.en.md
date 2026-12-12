@@ -6,15 +6,21 @@
 
 [Download the offline HTML](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow.html) · Desktop keyboard and mouse · WebGL 2
 
-[![The eclipse over Solar Observatory 09 and its guardian, Helios](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
+[![The eclipse over Solar Observatory 09 and its guardian, Helios](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)
 
-**[Download for Mac](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-macOS-arm64.zip)** · **[32 seconds of gameplay with sound](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)** · [Release notes and checksums](https://github.com/itsumu/Afterglow/releases/tag/v1.0.1)
+**[Download for Mac](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-macOS-arm64.zip)** · **[75-second gameplay guide](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)** · [32-second trailer](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4) · [Release notes and checksums](https://github.com/itsumu/Afterglow/releases/tag/v1.0.1)
 
 An eclipse has turned the guardians of Solar Observatory 09 against you. You have one platform, a dual-mode energy projector and two rechargeable dashes. Break the glowing cores, slip through the barrage and survive the solar storm.
 
 AFTERGLOW is a short, single-player arena FPS built with Godot 4.7. Fight 36 targets across four waves and chase a separate high score on each of three difficulties. The game runs offline. The in-game interface is in Simplified Chinese.
 
-[![Gameplay showing burst fire, a charged shot and the boss encounter](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
+## [Gameplay guide · 1 min 15 sec](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)
+
+Follow the highlighted controls through four waves, from a charged shot that takes out two drones to the final fight for the observatory. The guide cuts together highlights from one scripted run recorded in-engine, with game audio, English and Chinese cues, and chapter markers.
+
+`00:00` Charged shots and critical hits · `00:06` Dodging beams · `00:12` Picking an upgrade · `00:17` Time field · `00:39` Shield on dash · `00:52` Jumping shockwaves
+
+[![Gameplay showing burst fire, a charged shot and the boss encounter](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay-Guide.mp4)
 
 ## Play
 
