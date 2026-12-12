@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="night" x2=".35" y2="1">
+ <stop stop-color="#243846"/><stop offset=".52" stop-color="#101923"/><stop offset="1" stop-color="#070b14"/>
+</linearGradient>
+<linearGradient id="sun" x1=".16" y1="0" x2=".47" y2="1">
+ <stop stop-color="#ffe5a1"/><stop offset=".41" stop-color="#ffb344"/><stop offset="1" stop-color="#ee4431"/>
+</linearGradient>
+<radialGradient id="ember"><stop stop-color="#ffb439"/><stop offset=".33" stop-color="#ff6632"/><stop offset=".76" stop-color="#8f311e" stop-opacity=".5"/><stop offset="1" stop-color="#751926" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="44" y="44" width="936" height="936" rx="217" fill="url(#night)" stroke="#385061" stroke-width="8"/>
+<circle cx="512" cy="512" r="459" fill="url(#ember)"/>
+<circle cx="512" cy="512" r="284" fill="#151721" stroke="url(#sun)" stroke-width="32"/>
+<circle cx="512" cy="512" r="249" fill="#0b121b" stroke="#f66a33" stroke-width="3"/>
+<g fill="url(#sun)">
+ <path d="M155 517 330 430 460 498 398 539 258 539 330 601 394 612Z"/>
+ <path d="M869 517 694 430 564 498 626 539 766 539 694 601 630 612Z"/>
+ <path d="M512 286 638 661 568 629 512 455 456 629 386 661Z"/>
+ <path d="M512 698 478 611 512 568 546 611Z"/>
+ <path d="M512 115 554 250 512 289 470 250Z"/>
+ <path d="M512 893 482 801 512 764 542 801Z"/>
+</g>
+<circle cx="512" cy="512" r="320" fill="none" stroke="#ffda8e" stroke-width="4" stroke-dasharray="3 17"/>
+</svg>

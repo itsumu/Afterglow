@@ -1,0 +1,9 @@
+.godot/
+.DS_Store
+__pycache__/
+*.log
+*.avi
+*.pck
+*.mp4
+*.zip
+*.app/

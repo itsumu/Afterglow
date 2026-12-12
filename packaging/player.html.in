@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>余晖协议 · AFTERGLOW</title>
+<meta name="theme-color" content="#09151e">
+<link rel="icon" href="data:image/png;base64,@@ICON@@">
+<style>
+*{box-sizing:border-box}body,html{margin:0;background:#07121c;color:#f6fcff;font:16px system-ui,sans-serif;height:100%;width:100%;overflow:hidden}canvas{display:block;width:100%;height:100%;outline:0}#splash{position:fixed;inset:0;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 45%,#233241,#0c1924 50%,#060e17);transition:opacity .35s;pointer-events:none}#splash.ready{opacity:0}main{width:min(86vw,520px)}i{display:block;background:#0c151f;width:80px;height:80px;margin:auto;border-radius:50%;border:2px solid #ffb55c;box-shadow:2px 3px 0 #fff4c1,2px 5px 14px #ffa131,0 0 65px #fb7b2877}h1{font:italic 900 clamp(21px,5vw,46px) system-ui;letter-spacing:.09em;margin:34px 0 8px}h2{margin:0;color:#f7ac55;letter-spacing:.45em;font-size:18px;font-weight:500}#rail{height:3px;background:#384952;margin:42px auto 18px;width:76%}#bar{width:8%;height:100%;transition:width .25s;background:#ffae54}#status{font:13px system-ui;color:#d0e0e6;line-height:1.7;white-space:pre-line}small{color:#9eb4c3;display:block;margin-top:20px;font-size:12px}#splash.failed{pointer-events:auto;user-select:text}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="AFTERGLOW" oncontextmenu="event.preventDefault()"></canvas>
+<div id="splash"><main>
+<i></i><h1>AFTERGLOW</h1><h2>余晖协议</h2><div id="rail"><div id="bar"></div></div>
+<div id="status">正在加载观测站 · Loading the observatory</div>
+<small>WASD · Mouse · Shift · Space · R · Q · Esc</small>
+</main></div>
+<noscript>需要 JavaScript · Enable JavaScript to play.</noscript>
+<script>
+const boot = document.getElementById("splash");
+const bar = document.getElementById("bar");
+const statusLabel = document.getElementById("status");
+const config = @@CONFIG@@;
+const files = Object.create(null);
+function fail(error) {
+  console.error(error);
+  boot.className = "failed";
+  statusLabel.textContent = "启动失败 · Unable to start\n" + String(error);
+}
+function bytes(text) {
+  if (Uint8Array.fromBase64) return Uint8Array.fromBase64(text);
+  const b = atob(text), v = new Uint8Array(b.length);
+  for (let i=0; i<v.length; ++i) v[i] = b.charCodeAt(i);
+  return v;
+}
+function workletURL(data) {
+  return "data:application/javascript;base64," + data;
+}
+async function embeddedResource(path) {
+  const name = path.split("/").pop(), entry=files[name];
+  if (!entry) throw new Error("Unknown embedded file " + name);
+  const payload = bytes(entry);
+  const stream = new Blob([payload]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return new Response(stream, {headers:{"Content-Type":name.endsWith(".wasm")?"application/wasm":"application/octet-stream","Content-Length":config.fileSizes[name]}});
+}
+</script>
+<script>
+@@ENGINE@@
+</script>
+<script>
+files["index.wasm"]="@@WASM@@";
+files["index.pck"]="@@PCK@@";
+async function run() {
+  if (!window.WebAssembly || !window.WebGL2RenderingContext || !window.DecompressionStream) {
+    throw new Error("请使用支持 WebGL 2 的新版桌面浏览器。\nUse a recent desktop browser with WebGL 2 enabled.");
+  }
+  if (location.protocol === "file:") config.persistentPaths=[];
+  const engine = new Engine(config);
+  const canvas = document.getElementById("canvas");
+  bar.style.width="22%";
+  await engine.startGame({
+    canvas,
+    onProgress(n,total) {
+      if(total) bar.style.width = (22+Math.floor(n/total*68))+"%";
+    },
+    onExit(code) {
+      if(code) fail("Godot exited with code " + code);
+    }
+  });
+  bar.style.width="100%";
+  canvas.focus();
+  setTimeout(()=>{boot.className="ready";},220);
+  delete files["index.pck"];
+  delete files["index.wasm"];
+}
+run().catch(fail);
+</script>
+<template id="notices"><pre>@@NOTICES@@</pre></template>
+</body>
+</html>
