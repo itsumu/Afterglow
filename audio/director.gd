@@ -125,8 +125,10 @@ func _ready() -> void:
 
 
 func _add_bus(bus_name: String, send: String) -> void:
-	AudioServer.add_bus()
-	var idx := AudioServer.bus_count - 1
+	# Godot 4.7 Web can insert add_bus(-1) before Master in its sample mixer.
+	# Grow the array in place so both mixers keep Master at index zero.
+	var idx := AudioServer.bus_count
+	AudioServer.bus_count = idx + 1
 	AudioServer.set_bus_name(idx, bus_name)
 	AudioServer.set_bus_send(idx, send)
 

@@ -4,17 +4,17 @@
 
 ## [▶ 立即在线游玩](https://itsumu.github.io/Afterglow/)
 
-[下载单文件离线版](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow.html) · 电脑键鼠 · WebGL 2
+[下载单文件离线版](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow.html) · 电脑键鼠 · WebGL 2
 
-[![日食下的 09 号太阳观测站与首领「日蚀」](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-Gameplay.mp4)
+[![日食下的 09 号太阳观测站与首领「日蚀」](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
 
-**[下载 Mac 版](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-macOS-arm64.zip)**　·　**[32 秒实机演示，含原声](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-Gameplay.mp4)**　·　[版本与校验值](https://github.com/itsumu/Afterglow/releases/tag/v1.0.0)
+**[下载 Mac 版](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-macOS-arm64.zip)**　·　**[32 秒实机演示，含原声](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)**　·　[版本与校验值](https://github.com/itsumu/Afterglow/releases/tag/v1.0.1)
 
 日食开始，09 号太阳观测站的守卫失控。你只有一座平台、一台双模式能量投影器和两次可恢复的冲刺。穿过弹幕，击碎无人机的发光核心，在日冕风暴中夺回观测站。
 
 这是一款用 Godot 4.7 制作的单人第一人称射击短篇。四波战斗共 36 个目标，三档难度分别记录最高分。游戏可离线运行，界面为简体中文。
 
-[![实机片段，包含连射、蓄力攻击和首领战](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-Gameplay.mp4)
+[![实机片段，包含连射、蓄力攻击和首领战](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
 
 ## 开始游戏
 
@@ -88,3 +88,5 @@ python3 packaging/single_file.py ../web-export docs/index.html --godot-source /p
 ```
 
 打包脚本把 gzip 压缩的 WebAssembly 和游戏资源、引擎加载器、音频模块与许可文本写入同一个 HTML。[在线版](https://itsumu.github.io/Afterglow/)与离线下载版使用同一份文件。浏览器使用兼容渲染器，内嵌的 [Noto Sans SC 字体子集](fonts/OFL-NotoSansSC.txt)覆盖游戏内中文。
+
+[浏览器音效测试](tests/web_audio.cjs)会在临时浏览器中隔离其他声音，分别检测连射和蓄力攻击到达 Web Audio 输出端的信号。装好 `playwright-core` 后运行 `CHROME_BIN=/path/to/chrome node tests/web_audio.cjs`。在命令末尾加上网址即可检测线上版本。

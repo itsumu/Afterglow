@@ -4,17 +4,17 @@
 
 ## [▶ Play now in your browser](https://itsumu.github.io/Afterglow/)
 
-[Download the offline HTML](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow.html) · Desktop keyboard and mouse · WebGL 2
+[Download the offline HTML](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow.html) · Desktop keyboard and mouse · WebGL 2
 
-[![The eclipse over Solar Observatory 09 and its guardian, Helios](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-Gameplay.mp4)
+[![The eclipse over Solar Observatory 09 and its guardian, Helios](docs/afterglow.jpg)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
 
-**[Download for Mac](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-macOS-arm64.zip)** · **[32 seconds of gameplay with sound](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-Gameplay.mp4)** · [Release notes and checksums](https://github.com/itsumu/Afterglow/releases/tag/v1.0.0)
+**[Download for Mac](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-macOS-arm64.zip)** · **[32 seconds of gameplay with sound](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)** · [Release notes and checksums](https://github.com/itsumu/Afterglow/releases/tag/v1.0.1)
 
 An eclipse has turned the guardians of Solar Observatory 09 against you. You have one platform, a dual-mode energy projector and two rechargeable dashes. Break the glowing cores, slip through the barrage and survive the solar storm.
 
 AFTERGLOW is a short, single-player arena FPS built with Godot 4.7. Fight 36 targets across four waves and chase a separate high score on each of three difficulties. The game runs offline. The in-game interface is in Simplified Chinese.
 
-[![Gameplay showing burst fire, a charged shot and the boss encounter](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.0/Afterglow-Gameplay.mp4)
+[![Gameplay showing burst fire, a charged shot and the boss encounter](docs/footage.gif)](https://github.com/itsumu/Afterglow/releases/download/v1.0.1/Afterglow-Gameplay.mp4)
 
 ## Play
 
@@ -105,3 +105,5 @@ python3 packaging/single_file.py ../web-export docs/index.html --godot-source /p
 ```
 
 The packer embeds gzip-compressed WebAssembly and game resources, the engine loader, audio worklets and the license notices. [GitHub Pages](https://itsumu.github.io/Afterglow/) serves the same HTML as the offline download. The browser version uses the Compatibility renderer. The bundled [Noto Sans SC subset](fonts/OFL-NotoSansSC.txt) covers the game text.
+
+The optional [browser audio test](tests/web_audio.cjs) checks the final Web Audio signal for continuous fire and a charged shot while other sounds are silenced in a disposable browser. With `playwright-core` available, run `CHROME_BIN=/path/to/chrome node tests/web_audio.cjs`. Pass a URL as an argument to test a deployed build.
